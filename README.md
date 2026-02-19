@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# Kyle Saurman - Official Website
 
-This contains everything you need to run your app locally.
+A minimalist, high-performance landing page for **Kyle Saurman**, built with a focus on clean aesthetics, technical SEO, and professional storytelling.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1m2Bpgm-V6fB5mOZQafAasGkywjIExJqq
+## 🚀 Overview
 
-## Run Locally
+This site is designed to be a digital domain that explains Kyle's professional background, his core service offerings (SEO, Ads, and Conversion Optimization), and his unique journey from early intellectual pursuits to real-world impact.
 
-**Prerequisites:**  Node.js
+### Key Features
+- **Clean Matte Aesthetic**: Light green palette with refined shadows and typography.
+- **Narrative Journey**: Interactive storytelling sections highlighting key life milestones.
+- **Performance Portfolio**: Data-backed case studies showing real-world business results.
+- **Integrated Contact Form**: Functional lead generation via Web3Forms.
+- **Optimized for Speed**: No-build ESM architecture for instant loading.
 
+## 🛠 Tech Stack
+- **React 19**: Modern UI component architecture.
+- **Tailwind CSS**: Utility-first styling for responsive design.
+- **ES Modules (ESM)**: Native browser module support via [esm.sh](https://esm.sh).
+- **Web3Forms**: Serverless form submission handling.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📦 Deployment on GitHub Pages
+
+This project is optimized for static hosting. To deploy:
+
+1. Create a new repository on GitHub.
+2. Push all files in this directory to the `main` branch.
+3. Go to **Settings > Pages**.
+4. Select `Deploy from a branch` and choose the `main` branch.
+5. (Optional) Add a custom domain (e.g., `kylesaurman.com`) in the Pages settings.
+
+## 📝 Contact
+
+To reach out regarding optimization projects, please use the contact form on the live site.
